@@ -2,7 +2,7 @@
     =====================================
     generator=datazen
     version=3.2.4
-    hash=0d1f46167057fd571a2587a953624f99
+    hash=d4f283cc9a475dacf1b69fe4ce0549bb
     =====================================
 -->
 
@@ -13,4 +13,4 @@
 | transcript | vocal `=` | instrumental `=` | vocal `||` | instrumental `||` |
 |------------|-----------|------------------|------------|-------------------|
 | [`Advance Parlance!`](https://libre-embedded.com/briefings/advance_parlance.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/Wu2scJNHORY) | [<i class="bi bi-youtube"></i>](https://youtu.be/kpuY3xxgQyw) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/AlJIM37qoI4) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/fjvJRlsAbUw) |
-| [`"Planet Nuisance"`](/briefings/planet_nuisance.html) | <i class="bi bi-cassette-fill"></i> | <i class="bi bi-cassette-fill"></i> | <i class="bi bi-cassette-fill"></i> | <i class="bi bi-cassette-fill"></i> |
+| [`"Planet Nuisance"`](/briefings/planet_nuisance.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/CsYzJRfm2-Q) | [<i class="bi bi-youtube"></i>](https://youtu.be/phqUhIlGB9c) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/6VPOYcheQb4) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/s4jrWstfWf8) |
