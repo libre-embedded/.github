@@ -2,7 +2,7 @@
     =====================================
     generator=datazen
     version=3.2.4
-    hash=bfd865ffce4ad1399787c66f75884dd4
+    hash=d829170f816d90a776c6f12e418e9068
     =====================================
 -->
 
@@ -19,4 +19,5 @@
 | [`Necromantic Gluttons`](https://libre-embedded.com/briefings/necromantic_gluttons.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/2cGtf0dQh3M) | [<i class="bi bi-youtube"></i>](https://youtu.be/35s7I6df3Vc) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/JuxghHes5oc) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/-4X5-qxHkfQ) |
 | [`Von's`](https://libre-embedded.com/briefings/vons.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/qJjRZKyM--U) | [<i class="bi bi-youtube"></i>](https://youtu.be/eqe-w5WJetQ) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/0cfjviff6aM) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/eTc7KwYvGkI) |
 | [`Fake Cartman`](https://libre-embedded.com/briefings/fake_cartman.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/XnkZ6YB9w2U) | [<i class="bi bi-youtube"></i>](https://youtu.be/XgNL3PzSPX0) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/qLsy3m1MQyA) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/aAoh-jtDqg4) |
-| [`Who Do You Play For`](https://libre-embedded.com/briefings/who_do_you_play_for.md.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/3d-HqnoGU64) | [<i class="bi bi-youtube"></i>](https://youtu.be/XbgdJFbrY8c) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/WGRsckk830Y) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/sXmFZTV_3cE) |
+| [`Who Do You Play For`](https://libre-embedded.com/briefings/who_do_you_play_for.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/3d-HqnoGU64) | [<i class="bi bi-youtube"></i>](https://youtu.be/XbgdJFbrY8c) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/WGRsckk830Y) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/sXmFZTV_3cE) |
+| [`Sadism Fractal`](https://libre-embedded.com/briefings/sadism_fractal.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/coKtVG7vFpY) | [<i class="bi bi-youtube"></i>](https://youtu.be/-SPr17mZk3E) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/OvGyQEb65sQ) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/Ygv0dIfJ6BE) |
