@@ -2,7 +2,7 @@
     =====================================
     generator=datazen
     version=3.2.4
-    hash=d829170f816d90a776c6f12e418e9068
+    hash=99b8ca05a822a0d9a71128cbfc5e2d77
     =====================================
 -->
 
@@ -21,3 +21,5 @@
 | [`Fake Cartman`](https://libre-embedded.com/briefings/fake_cartman.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/XnkZ6YB9w2U) | [<i class="bi bi-youtube"></i>](https://youtu.be/XgNL3PzSPX0) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/qLsy3m1MQyA) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/aAoh-jtDqg4) |
 | [`Who Do You Play For`](https://libre-embedded.com/briefings/who_do_you_play_for.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/3d-HqnoGU64) | [<i class="bi bi-youtube"></i>](https://youtu.be/XbgdJFbrY8c) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/WGRsckk830Y) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/sXmFZTV_3cE) |
 | [`Sadism Fractal`](https://libre-embedded.com/briefings/sadism_fractal.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/coKtVG7vFpY) | [<i class="bi bi-youtube"></i>](https://youtu.be/-SPr17mZk3E) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/OvGyQEb65sQ) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/Ygv0dIfJ6BE) |
+| [`Mirror Too`](https://libre-embedded.com/briefings/mirror_too.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/E3ALqCPINbI) | [<i class="bi bi-youtube"></i>](https://youtu.be/Y6WkVCtOBbo) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/p8SI6p8JVAE) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/kM38rcPx0jw) |
+| [`Unrepentant Hecklers`](https://libre-embedded.com/briefings/unrepentant_hecklers.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/Et16k0QNBy0) | [<i class="bi bi-youtube"></i>](https://youtu.be/yOefR38MVvs) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/g4kMr422obQ) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/XO0dps84Qnc) |
