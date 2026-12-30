@@ -2,7 +2,7 @@
     =====================================
     generator=datazen
     version=3.2.4
-    hash=99b8ca05a822a0d9a71128cbfc5e2d77
+    hash=750e6290b1515a9b94672f3d1f17e1a5
     =====================================
 -->
 
@@ -23,3 +23,4 @@
 | [`Sadism Fractal`](https://libre-embedded.com/briefings/sadism_fractal.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/coKtVG7vFpY) | [<i class="bi bi-youtube"></i>](https://youtu.be/-SPr17mZk3E) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/OvGyQEb65sQ) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/Ygv0dIfJ6BE) |
 | [`Mirror Too`](https://libre-embedded.com/briefings/mirror_too.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/E3ALqCPINbI) | [<i class="bi bi-youtube"></i>](https://youtu.be/Y6WkVCtOBbo) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/p8SI6p8JVAE) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/kM38rcPx0jw) |
 | [`Unrepentant Hecklers`](https://libre-embedded.com/briefings/unrepentant_hecklers.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/Et16k0QNBy0) | [<i class="bi bi-youtube"></i>](https://youtu.be/yOefR38MVvs) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/g4kMr422obQ) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/XO0dps84Qnc) |
+| [`Let's Be Frank`](https://libre-embedded.com/briefings/lets_be_frank.html) | [<i class="bi bi-youtube"></i>](https://youtu.be/UjnbMJSXXxA) | [<i class="bi bi-youtube"></i>](https://youtu.be/xIL4Qh4boNM) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/-CXN548qmr8) | [<i class="bi bi-youtube"></i>](https://youtube.com/shorts/_xFWRMWFbUQ) |
